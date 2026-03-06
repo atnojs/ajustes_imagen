@@ -54,7 +54,7 @@ try {
   // --- TAREA: MEJORAR PROMPT ---
   if ($task === 'enhancePrompt') {
     if (!$apiKey) throw new Exception('Falta API Key de Gemini', 500);
-    $modelUrl = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3-pro-image-preview:generateContent?key=' . urlencode($apiKey);
+    $modelUrl = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-image-preview:generateContent?key=' . urlencode($apiKey);
     $isMaskMode = $json['isMaskMode'] ?? false;
 
     if ($isMaskMode) {
